@@ -1,0 +1,26 @@
+TURNING LOSSES INTO LOYALTY
+Analyzing Churn Risk in Subscription-Based Services
+==========================================================
+
+PROJECT DATA
+Dataset: CustomerSubscriptions.csv
+Total customer records: 100
+Active customers: 73
+Churned customers: 27
+Overall churn rate: 27.0%
+
+KEY INSIGHTS
+1. The overall churn rate in this generated sample is 27.0%; it provides a baseline for retention tracking.
+2. Monthly subscriptions show the highest churn rate (41.2%), while Yearly show the lowest (5.9%).
+3. The 26-35 age group has the highest churn rate (34.6%) among age groups represented in this sample.
+4. 11 customers have fewer than 5 sessions and feedback below 5; these customers may need early support.
+5. Average feedback score is 6.13/10. Customers inactive for over 60 days should be considered for a re-engagement campaign.
+
+BUSINESS SUGGESTIONS
+- Contact customers with low feedback scores to understand and resolve service issues.
+- Send reminders, class recommendations and wellness content to customers with low session attendance.
+- Offer suitable renewal benefits to at-risk monthly subscribers.
+- Run a win-back campaign for customers who have not logged in for more than 60 days.
+- Review churn by subscription type and age group every month.
+
+NOTE: This is a synthetic practice dataset generated for this project. Insights describe these 100 sample records, not a real company.
